@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Philips Hue Starter Set",
+    "category": "Elektronik",
+    "price": 89.99,
+    "oldPrice": 129.99,
+    "image": "https://via.placeholder.com/300x200/0A2540/FFFFFF?text=Philips+Hue",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-1",
+    "description": "Smartes Licht für dein Zuhause. Inklusive Bridge und 3 Farb-Lampen."
+  },
+  {
+    "id": 2,
+    "title": "Gardena Bewässerungssteuerung",
+    "category": "Baumarkt",
+    "price": 54.99,
+    "oldPrice": 79.99,
+    "image": "https://via.placeholder.com/300x200/1B5E20/FFFFFF?text=Gardena",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-2",
+    "description": "Automatische Bewässerung für deinen Garten. Steuerbar per App."
+  },
+  {
+    "id": 3,
+    "title": "Apple AirPods Pro (Gen 2)",
+    "category": "Elektronik",
+    "price": 199.00,
+    "oldPrice": 279.00,
+    "image": "https://via.placeholder.com/300x200/333333/FFFFFF?text=AirPods+Pro",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-3",
+    "description": "Active Noise Cancelling, Spatial Audio und verbesserte Akkulaufzeit."
+  },
+  {
+    "id": 4,
+    "title": "Ninja Air Fryer",
+    "category": "Haushalt",
+    "price": 89.99,
+    "oldPrice": 149.99,
+    "image": "https://via.placeholder.com/300x200/D32F2F/FFFFFF?text=Ninja+Air+Fryer",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-4",
+    "description": "Fettfrei frittieren, backen und grillen. 4,7 Liter Fassungsvermögen."
+  },
+  {
+    "id": 5,
+    "title": "Xiaomi Mi Smart Band 8",
+    "category": "Sport",
+    "price": 34.99,
+    "oldPrice": 59.99,
+    "image": "https://via.placeholder.com/300x200/0D47A1/FFFFFF?text=Xiaomi+Band+8",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-5",
+    "description": "Fitness-Tracker mit AMOLED-Display, Herzfrequenzmesser und Schlafanalyse."
+  },
+  {
+    "id": 6,
+    "title": "Bosch Akkuschrauber GSR 12V-15",
+    "category": "Baumarkt",
+    "price": 79.90,
+    "oldPrice": 119.90,
+    "image": "https://via.placeholder.com/300x200/F57C00/FFFFFF?text=Bosch+GSR",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-6",
+    "description": "Kompakter Akkuschrauber mit 2 Akkus. Ideal für Heimwerker."
+  },
+  {
+    "id": 7,
+    "title": "Braun Series 7 Rasierer",
+    "category": "Drogerie",
+    "price": 149.99,
+    "oldPrice": 199.99,
+    "image": "https://via.placeholder.com/300x200/424242/FFFFFF?text=Braun+Series+7",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-7",
+    "description": "Nass- und Trockenrasur mit intelligentem Schalltechnologie-Antrieb."
+  },
+  {
+    "id": 8,
+    "title": "Samsung 32-Zoll-Monitor",
+    "category": "Elektronik",
+    "price": 199.99,
+    "oldPrice": 299.99,
+    "image": "https://via.placeholder.com/300x200/1A237E/FFFFFF?text=Samsung+Monitor",
+    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-8",
+    "description": "Curved Monitor mit QHD-Auflösung. Perfekt für Home-Office und Gaming."
+  }
+]
