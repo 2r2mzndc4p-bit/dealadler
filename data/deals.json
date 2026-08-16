@@ -1,82 +1,102 @@
 [
   {
     "id": 1,
-    "title": "Philips Hue Starter Set",
-    "category": "Elektronik",
-    "price": 89.99,
-    "oldPrice": 129.99,
-    "image": "https://via.placeholder.com/300x200/0A2540/FFFFFF?text=Philips+Hue",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-1",
-    "description": "Smartes Licht für dein Zuhause. Inklusive Bridge und 3 Farb-Lampen."
+    "title": "Active Noise Cancelling Wireless Earbuds Bluetooth Headphones 90 Hrs Playtime Ear Buds with Hi-Res Stereo Deep Bass Power Display Earphones with Earhooks Waterproof Transparency Headset Sports/Running",
+    "category": "Kopfhörer",
+    "price": 60.52,
+    "image": "https://m.media-amazon.com/images/I/71t-NRjVRtL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0H9CT9TS4?tag=klarblickhome-21",
+    "rating": 5,
+    "reviewCount": 162
   },
   {
     "id": 2,
-    "title": "Gardena Bewässerungssteuerung",
-    "category": "Baumarkt",
-    "price": 54.99,
-    "oldPrice": 79.99,
-    "image": "https://via.placeholder.com/300x200/1B5E20/FFFFFF?text=Gardena",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-2",
-    "description": "Automatische Bewässerung für deinen Garten. Steuerbar per App."
+    "title": "TRAUSI Wireless Earbuds with Smart Touch Screen & 180° Rotating Case – Bluetooth 5.4 Headphones, Noise Cancelling Ear Buds, Stress Relief Design Earphones",
+    "category": "Kopfhörer",
+    "price": 23.33,
+    "image": "https://m.media-amazon.com/images/I/71LiHmn5oYL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0GR96L4V7?tag=klarblickhome-21",
+    "rating": 5,
+    "reviewCount": 69
   },
   {
     "id": 3,
-    "title": "Apple AirPods Pro (Gen 2)",
-    "category": "Elektronik",
-    "price": 199.00,
-    "oldPrice": 279.00,
-    "image": "https://via.placeholder.com/300x200/333333/FFFFFF?text=AirPods+Pro",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-3",
-    "description": "Active Noise Cancelling, Spatial Audio und verbesserte Akkulaufzeit."
+    "title": "OKEEFE Wireless Ear Buds Bluetooth Earbuds Translation Earbuds Real Time 70H Playtime Wireless Headphones AI Bluetooth Headphones for Travel Meeting Sports",
+    "category": "Kopfhörer",
+    "price": 86.46,
+    "image": "https://m.media-amazon.com/images/I/716ZVKVK29L._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0H8SWLCF8?tag=klarblickhome-21",
+    "rating": 5,
+    "reviewCount": 55
   },
   {
     "id": 4,
-    "title": "Ninja Air Fryer",
-    "category": "Haushalt",
-    "price": 89.99,
-    "oldPrice": 149.99,
-    "image": "https://via.placeholder.com/300x200/D32F2F/FFFFFF?text=Ninja+Air+Fryer",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-4",
-    "description": "Fettfrei frittieren, backen und grillen. 4,7 Liter Fassungsvermögen."
+    "title": "Wireless Earbuds Bluetooth 5.4 Headphones, Noise Cancelling Mic Ear Buds with 50H Playback, LED Digital Display, IPX7 Waterproof Earphones for Office/Running/Workout",
+    "category": "Kopfhörer",
+    "price": 14.69,
+    "image": "https://m.media-amazon.com/images/I/61PPiCaslSL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0H7H62X17?tag=klarblickhome-21",
+    "rating": 5,
+    "reviewCount": 48
   },
   {
     "id": 5,
-    "title": "Xiaomi Mi Smart Band 8",
-    "category": "Sport",
-    "price": 34.99,
-    "oldPrice": 59.99,
-    "image": "https://via.placeholder.com/300x200/0D47A1/FFFFFF?text=Xiaomi+Band+8",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-5",
-    "description": "Fitness-Tracker mit AMOLED-Display, Herzfrequenzmesser und Schlafanalyse."
+    "title": "Wireless Earbuds, Bluetooth 5.4 Headphones with Multifunctional Touch Screen, 48H Bass Stereo Ear Buds with ANC/ENC Noise Cancelling/Transparency Mode, IPX7 Earphones with 5 EQ Modes for iOS Android",
+    "category": "Kopfhörer",
+    "price": 27.67,
+    "image": "https://m.media-amazon.com/images/I/71ym35VlGmL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0HB95MBY5?tag=klarblickhome-21",
+    "rating": 4.9,
+    "reviewCount": 134
   },
   {
     "id": 6,
-    "title": "Bosch Akkuschrauber GSR 12V-15",
-    "category": "Baumarkt",
-    "price": 79.90,
-    "oldPrice": 119.90,
-    "image": "https://via.placeholder.com/300x200/F57C00/FFFFFF?text=Bosch+GSR",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-6",
-    "description": "Kompakter Akkuschrauber mit 2 Akkus. Ideal für Heimwerker."
+    "title": "Wireless Earbuds, Bluetooth 5.4 ear buds with 4 ENC Noise Cancelling Mics, Bluetooth Earbuds with 48H Playtime, IPX7 Waterproof Workout earbuds, Black headphones HiFi Sound LED Display for iOS Android",
+    "category": "Kopfhörer",
+    "price": 17.29,
+    "image": "https://m.media-amazon.com/images/I/714vD9AKfqL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0HBP86B5D?tag=klarblickhome-21",
+    "rating": 4.9,
+    "reviewCount": 85
   },
   {
     "id": 7,
-    "title": "Braun Series 7 Rasierer",
-    "category": "Drogerie",
-    "price": 149.99,
-    "oldPrice": 199.99,
-    "image": "https://via.placeholder.com/300x200/424242/FFFFFF?text=Braun+Series+7",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-7",
-    "description": "Nass- und Trockenrasur mit intelligentem Schalltechnologie-Antrieb."
+    "title": "Wireless Earbuds, Bluetooth 5.4 Ear Buds Bass Stereo, Headphones with Noise Cancelling Mic, LED Display in Ear Earphones Clear Calls, IP7 Waterproof Bluetooth Earbuds for Phone/Android/iPad Dark Black",
+    "category": "Kopfhörer",
+    "price": 0,
+    "image": "https://m.media-amazon.com/images/I/61Ks69uUYZL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0H9LRGB3B?tag=klarblickhome-21",
+    "rating": 4.8,
+    "reviewCount": 891
   },
   {
     "id": 8,
-    "title": "Samsung 32-Zoll-Monitor",
-    "category": "Elektronik",
-    "price": 199.99,
-    "oldPrice": 299.99,
-    "image": "https://via.placeholder.com/300x200/1A237E/FFFFFF?text=Samsung+Monitor",
-    "affiliateLink": "https://amazon.de/dp/ Beispiel-Link-8",
-    "description": "Curved Monitor mit QHD-Auflösung. Perfekt für Home-Office und Gaming."
+    "title": "75H Sports Wireless Earbuds Bluetooth 5.4 Headphones Stereo Deep Bass,Black | Over Ear Buds with Earhooks, LED Display Bluetooth Earbuds with 4 ENC Mic, IP7 Waterproof Earphone for Running",
+    "category": "Kopfhörer",
+    "price": 17.29,
+    "image": "https://m.media-amazon.com/images/I/71+pu2dvaEL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0H8RZ7VPP?tag=klarblickhome-21",
+    "rating": 4.8,
+    "reviewCount": 202
+  },
+  {
+    "id": 9,
+    "title": "Wireless Earbuds, Smart Touchscreen Ear Buds, ANC Headphones, Bluetooth 5.4 | 48H Playtime, ENC Clear Calls, 13mm Drivers, 5 EQ Modes, Hi-Fi Deep Bass, Lightweight Fit, for iPhone/Android/Pad",
+    "category": "Kopfhörer",
+    "price": 14.69,
+    "image": "https://m.media-amazon.com/images/I/61UhjNWNvbL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0HCBSHWVQ?tag=klarblickhome-21",
+    "rating": 4.8,
+    "reviewCount": 103
+  },
+  {
+    "id": 10,
+    "title": "ZIUTY Ear Buds Wireless Earbuds, Bluetooth 5.4 Headphones, Deep Bass Stereo | 4 ENC Noise Cancelling Mic, 48H Playtime, LED Display, IPX7 Waterproof, In-ear Earphone for Sports Workout, Graphite",
+    "category": "Kopfhörer",
+    "price": 12.96,
+    "image": "https://m.media-amazon.com/images/I/61-89oRHwHL._AC_UY218_.jpg",
+    "affiliateLink": "https://www.amazon.com/dp/B0H8D74TGS?tag=klarblickhome-21",
+    "rating": 4.8,
+    "reviewCount": 87
   }
 ]
