@@ -1,0 +1,69 @@
+{
+  "_hinweis": "Aktions- und Kategorieseiten aus dem EPN-Dashboard (Verkauf + Veranstaltungen). Vor dem Kopieren im Dashboard: Location auf 'eBay DE' stellen. expiresAt kommt 1:1 vom Dashboard (Feld 'Expires', Format YYYY-MM-DD). Abgelaufene Einträge werden automatisch ausgeblendet - können aber irgendwann aus dieser Datei entfernt werden, damit sie nicht unübersichtlich wird.",
+  "items": [
+    {
+      "id": "asics-outlet-2026",
+      "title": "Asics im eBay Outlet",
+      "description": "Bis zu 60 % sparen ggü. UVP.",
+      "expiresAt": "2030-07-31",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/asics-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "crocs-outlet-2026",
+      "title": "Crocs im eBay Outlet",
+      "description": "Reduzierte Modelle im offiziellen Outlet.",
+      "expiresAt": "2030-07-31",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/crocs-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "tom-ford-outlet-2026",
+      "title": "Tom Ford im eBay Outlet",
+      "description": "Reduzierte Stücke aus dem Luxussegment.",
+      "expiresAt": "2030-07-31",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/tom-ford-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "sioux-outlet-2026",
+      "title": "Sioux im eBay Outlet",
+      "description": "Bis zu 45 % sparen ggü. UVP.",
+      "expiresAt": "2030-07-31",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/sioux-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "wrangler-outlet-2026",
+      "title": "Wrangler im eBay Outlet",
+      "description": "Bis zu 50 % sparen ggü. UVP.",
+      "expiresAt": "2030-06-30",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/wrangler-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "zero-outlet-2026",
+      "title": "zero im eBay Outlet",
+      "description": "Bis zu 60 % sparen ggü. UVP.",
+      "expiresAt": "2030-05-31",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/zero-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "adidas-outlet-2026",
+      "title": "adidas im eBay Outlet",
+      "description": "Bis zu 40 % sparen ggü. UVP.",
+      "expiresAt": "2030-09-30",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/adidas-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    },
+    {
+      "id": "bullboxer-outlet-2026",
+      "title": "Bullboxer im eBay Outlet",
+      "description": "Bis zu 40 % sparen ggü. UVP.",
+      "expiresAt": "2030-04-30",
+      "affiliateLink": "https://www.ebay.de/e/_fashion/bullboxer-outlet?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339192475&toolid=20014&customid=&mkevt=1",
+      "addedAt": "2026-08-18"
+    }
+  ]
+}

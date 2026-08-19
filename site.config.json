@@ -1,0 +1,40 @@
+{
+  "siteUrl": "https://dealadler.de",
+  "providers": {
+    "amazon": {
+      "label": "Amazon",
+      "disclosureKeyword": "Amazon-Partnerprogramm",
+      "host": "www.amazon.de",
+      "base": "https://www.amazon.de",
+      "tagSuffix": "-21",
+      "_hinweis": "Eigene Tracking-ID pro Platzierung in PartnerNet anlegen (Kontoeinstellungen > Tracking-IDs verwalten). Solange hier überall dieselbe ID steht, warnt npm run check.",
+      "default": "klarblickhome-21",
+      "placements": {
+        "card": "klarblickhome-21",
+        "guide": "klarblickhome-21",
+        "toplist": "klarblickhome-21"
+      }
+    },
+    "ebay": {
+      "label": "eBay",
+      "disclosureKeyword": "eBay Partner Network",
+      "host": "www.ebay.de",
+      "base": "https://www.ebay.de",
+      "_hinweis": "Rotation ID für ebay.de aus der EPN-Doku, marktplatzspezifisch. Campaign IDs aus dem EPN-Konto unter Kampagnen.",
+      "rotationId": "707-53477-19255-0",
+      "channelId": 1,
+      "eventType": 1,
+      "toolId": 10001,
+      "default": "5339189467",
+      "placements": {
+        "card": "5339192474",
+        "guide": "5339192475",
+        "toplist": "5339189467"
+      }
+    }
+  },
+  "prices": {
+    "maxAgeHours": 24,
+    "allowedSource": "creators-api"
+  }
+}
